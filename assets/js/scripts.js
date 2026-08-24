@@ -20,3 +20,11 @@ if (showMoreLinkedinBtn) {
         showMoreLinkedinBtn.classList.add('hidden');
     }
 }
+
+/*
+ * Keep the footer copyright year current regardless of when the site was last built
+ */
+var copyrightYear = document.querySelector('#copyright-year');
+if (copyrightYear) {
+    copyrightYear.textContent = new Date().getFullYear();
+}
