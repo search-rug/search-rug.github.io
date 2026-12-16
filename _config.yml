@@ -78,7 +78,6 @@ defaults:
       sitemap: false
 
 plugins:
-  - jekyll-environment-variables
   - jekyll-seo-tag
   - jekyll-sitemap
 

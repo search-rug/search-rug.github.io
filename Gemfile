@@ -1,24 +1,23 @@
 source "https://rubygems.org"
 
-# gem "github-pages", group: :jekyll_plugins
+# Same Jekyll and plugin versions as the GitHub Pages build that publishes the site
+# (https://pages.github.com/versions/). The "github-pages" gem itself can't be used
+# here: it needs Ruby < 4.0. Bump these when GitHub's versions change.
+gem "jekyll", "~> 3.10.0"
+gem "kramdown", "~> 2.4.0"
+gem "kramdown-parser-gfm", "~> 1.1.0"
 
-# If you want to use Jekyll native, uncomment the line below.
-# To upgrade, run `bundle update`.
 gem "webrick", "~> 1.7"
-# gem "jekyll", "~> 4.2"
 
 gem "wdm", "~> 0.1.1" if Gem.win_platform?
 
-# If you have any plugins, put them here!
+# Plugins (must be supported by GitHub Pages)
 group :jekyll_plugins do
-  gem "jekyll-environment-variables"
-  gem 'jekyll-seo-tag'
-  # gem "jekyll-archives"
-  # gem "jekyll-feed"
-  gem 'jekyll-sitemap'
-  # gem 'hawkins'
+  gem "jekyll-seo-tag", "~> 2.8.0"
+  gem "jekyll-sitemap", "~> 1.4.0"
 end
 
+# Former default gems that Ruby 4.0 no longer ships
 gem "logger", "~> 1.7"
 
 gem "csv", "~> 3.3"
